@@ -2,7 +2,7 @@
 
 # VC4 stack wiki
 
-Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `38460bc`.
+Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `3417149`.
 
 | page | source |
 |---|---|
@@ -16,6 +16,7 @@ Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) a
 | [CLOCK-VARIANCE](CLOCK-VARIANCE) | `docs/CLOCK-VARIANCE.md` |
 | [COMPLETENESS](COMPLETENESS) | `docs/COMPLETENESS.md` |
 | [CONV-RESULTS](CONV-RESULTS) | `docs/CONV-RESULTS.md` |
+| [COST-COMPARISON](COST-COMPARISON) | `docs/COST-COMPARISON.md` |
 | [DAEMON](DAEMON) | `docs/DAEMON.md` |
 | [Documentation-Index](Documentation-Index) | `docs/README.md` |
 | [ECOSYSTEM](ECOSYSTEM) | `docs/ECOSYSTEM.md` |
