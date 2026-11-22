@@ -2,7 +2,7 @@
 
 # VC4 stack wiki
 
-Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `694ed4b`.
+Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `bdf3f4d`.
 
 | page | source |
 |---|---|
@@ -35,6 +35,7 @@ Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) a
 | [OPS-REDUCE](OPS-REDUCE) | `docs/OPS-REDUCE.md` |
 | [OPS-RNN](OPS-RNN) | `docs/OPS-RNN.md` |
 | [OPS-UNARY](OPS-UNARY) | `docs/OPS-UNARY.md` |
+| [OPTIMIZER](OPTIMIZER) | `docs/OPTIMIZER.md` |
 | [Overview](Overview) | `README.md` |
 | [PJRT](PJRT) | `docs/PJRT.md` |
 | [PYTHON-API](PYTHON-API) | `docs/PYTHON-API.md` |
