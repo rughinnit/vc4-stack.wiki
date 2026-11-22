@@ -1,6 +1,6 @@
-<!-- Generated from docs/TROUBLESHOOTING.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/TROUBLESHOOTING.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/TROUBLESHOOTING.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/TROUBLESHOOTING.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/TROUBLESHOOTING.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/TROUBLESHOOTING.md) at `dd50da4`. Edit the repository, not this page.
 
 # Troubleshooting the VC4 stack
 

@@ -1,6 +1,6 @@
-<!-- Generated from docs/OPS-UNARY.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/OPS-UNARY.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/OPS-UNARY.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/OPS-UNARY.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/OPS-UNARY.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/OPS-UNARY.md) at `dd50da4`. Edit the repository, not this page.
 
 # The inverse and hyperbolic unary family on the VC4 QPUs
 

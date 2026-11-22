@@ -1,6 +1,6 @@
-<!-- Generated from docs/int8-RESULTS.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/int8-RESULTS.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/int8-RESULTS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/int8-RESULTS.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/int8-RESULTS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/int8-RESULTS.md) at `dd50da4`. Edit the repository, not this page.
 
 # int8 dot products on the VideoCore IV QPU — what exists and what it measures
 

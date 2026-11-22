@@ -1,6 +1,6 @@
-<!-- Generated from docs/FINDINGS.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/FINDINGS.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/FINDINGS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/FINDINGS.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/FINDINGS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/FINDINGS.md) at `dd50da4`. Edit the repository, not this page.
 
 # Findings catalogue — what this work unfolded
 

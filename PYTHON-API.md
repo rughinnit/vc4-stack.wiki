@@ -1,6 +1,6 @@
-<!-- Generated from docs/PYTHON-API.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/PYTHON-API.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/PYTHON-API.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/PYTHON-API.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/PYTHON-API.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/PYTHON-API.md) at `dd50da4`. Edit the repository, not this page.
 
 # vc4infer Python API
 

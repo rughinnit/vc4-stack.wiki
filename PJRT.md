@@ -1,6 +1,6 @@
-<!-- Generated from docs/PJRT.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/PJRT.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/PJRT.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/PJRT.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/PJRT.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/PJRT.md) at `dd50da4`. Edit the repository, not this page.
 
 # JAX on the VideoCore IV QPUs: the PJRT plugin
 

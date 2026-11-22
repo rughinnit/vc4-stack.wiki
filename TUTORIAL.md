@@ -1,6 +1,6 @@
-<!-- Generated from docs/TUTORIAL.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/TUTORIAL.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/TUTORIAL.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/TUTORIAL.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/TUTORIAL.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/TUTORIAL.md) at `dd50da4`. Edit the repository, not this page.
 
 # Tutorial: from a stock Pi to YOLO and PyTorch on the VideoCore IV QPUs
 

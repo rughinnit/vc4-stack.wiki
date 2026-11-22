@@ -1,6 +1,6 @@
-<!-- Generated from docs/TRAINING-MEMORY.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/TRAINING-MEMORY.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/TRAINING-MEMORY.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/TRAINING-MEMORY.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/TRAINING-MEMORY.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/TRAINING-MEMORY.md) at `dd50da4`. Edit the repository, not this page.
 
 # Training memory budget — what fits in the arena
 

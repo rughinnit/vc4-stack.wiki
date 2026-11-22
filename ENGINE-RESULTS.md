@@ -1,6 +1,6 @@
-<!-- Generated from docs/ENGINE-RESULTS.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/ENGINE-RESULTS.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/ENGINE-RESULTS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/ENGINE-RESULTS.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/ENGINE-RESULTS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/ENGINE-RESULTS.md) at `dd50da4`. Edit the repository, not this page.
 
 # engine-fast2 — asm10 GEMM port: generalised addressing FIXED, suite green
 

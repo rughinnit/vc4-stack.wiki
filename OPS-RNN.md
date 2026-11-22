@@ -1,6 +1,6 @@
-<!-- Generated from docs/OPS-RNN.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/OPS-RNN.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/OPS-RNN.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/OPS-RNN.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/OPS-RNN.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/OPS-RNN.md) at `dd50da4`. Edit the repository, not this page.
 
 # Recurrent, random, signal and quantise operators on the VC4 QPUs
 

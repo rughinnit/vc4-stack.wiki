@@ -1,6 +1,6 @@
-<!-- Generated from docs/OPS-REDUCE.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/OPS-REDUCE.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/OPS-REDUCE.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/OPS-REDUCE.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/OPS-REDUCE.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/OPS-REDUCE.md) at `dd50da4`. Edit the repository, not this page.
 
 # Reductions, comparisons and the shape/arithmetic tail on the VC4 QPUs
 

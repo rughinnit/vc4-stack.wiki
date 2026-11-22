@@ -1,6 +1,6 @@
-<!-- Generated from docs/FRAMEWORKS.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/FRAMEWORKS.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/FRAMEWORKS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/FRAMEWORKS.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/FRAMEWORKS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/FRAMEWORKS.md) at `dd50da4`. Edit the repository, not this page.
 
 # Framework support on VC4 — what plugs in, what it costs, what it cannot do
 

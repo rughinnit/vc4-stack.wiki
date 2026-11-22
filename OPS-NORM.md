@@ -1,6 +1,6 @@
-<!-- Generated from docs/OPS-NORM.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/OPS-NORM.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/OPS-NORM.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/OPS-NORM.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/OPS-NORM.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/OPS-NORM.md) at `dd50da4`. Edit the repository, not this page.
 
 # Pooling, normalisation, softmax variants and losses on the VC4 QPUs
 

@@ -1,6 +1,6 @@
-<!-- Generated from docs/README.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/README.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/README.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/README.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/README.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/README.md) at `dd50da4`. Edit the repository, not this page.
 
 # vc4-stack documentation index
 
@@ -17,6 +17,7 @@ and every path below is relative to the repository root unless it starts with
 
 | document | contents |
 |---|---|
+| [wiki](https://github.com/rughinnit/vc4-stack/wiki) | the same pages, generated from this directory by `tools/wiki_sync.py`; edit here, never there |
 | [`TUTORIAL.md`](TUTORIAL) | **start here**: prerequisites, install (apt/pip/source), verify, YOLO three ways, PyTorch backend, ONNX export, measured performance |
 | [`TROUBLESHOOTING.md`](TROUBLESHOOTING) | every failure mode we hit: symptom, cause, fix (JIT status=2, policy errors, GPU wedge, flock, coherency, arena/CMA, FPU, `/tmp`) |
 | [`API.md`](API) | reference for `vc4infer` (`Engine`/`Device`/`Detector`/`postprocess`/Ultralytics, errors, `host_policy`) and `torch_vc4` (op table, autograd, accuracy) |

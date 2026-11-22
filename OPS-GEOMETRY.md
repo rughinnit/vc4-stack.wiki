@@ -1,6 +1,6 @@
-<!-- Generated from docs/OPS-GEOMETRY.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/OPS-GEOMETRY.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/OPS-GEOMETRY.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/OPS-GEOMETRY.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/OPS-GEOMETRY.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/OPS-GEOMETRY.md) at `dd50da4`. Edit the repository, not this page.
 
 # Geometry, detection and contraction on the VC4 QPUs
 

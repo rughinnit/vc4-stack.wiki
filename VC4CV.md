@@ -1,6 +1,6 @@
-<!-- Generated from docs/VC4CV.md at cbf9276. Edit the repository, not this page. -->
+<!-- Generated from docs/VC4CV.md at dd50da4. Edit the repository, not this page. -->
 
-> Generated from [`docs/VC4CV.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/VC4CV.md) at `cbf9276`. Edit the repository, not this page.
+> Generated from [`docs/VC4CV.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/VC4CV.md) at `dd50da4`. Edit the repository, not this page.
 
 # VC4CV — VideoCore IV Computer Vision framework (Seneral)
 
