@@ -1,6 +1,6 @@
-<!-- Generated from docs/REFERENCES.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/REFERENCES.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/REFERENCES.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/REFERENCES.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/REFERENCES.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/REFERENCES.md). Edit the repository, not this page.
 
 # References
 

@@ -1,6 +1,6 @@
-<!-- Generated from docs/COMPLETENESS.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/COMPLETENESS.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/COMPLETENESS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/COMPLETENESS.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/COMPLETENESS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/COMPLETENESS.md). Edit the repository, not this page.
 
 # ONNX operator completeness (generated)
 

@@ -1,6 +1,6 @@
-<!-- Generated from docs/BUILD.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/BUILD.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/BUILD.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/BUILD.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/BUILD.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/BUILD.md). Edit the repository, not this page.
 
 # Building on the 1 GB Pi: jobs, ccache and what is actually safe
 

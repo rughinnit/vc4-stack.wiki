@@ -1,6 +1,6 @@
-<!-- Generated from docs/VC4INFER.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/VC4INFER.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/VC4INFER.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/VC4INFER.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/VC4INFER.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/VC4INFER.md). Edit the repository, not this page.
 
 # vc4infer — ONNX inference on the VideoCore IV QPUs
 

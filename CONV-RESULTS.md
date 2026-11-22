@@ -1,6 +1,6 @@
-<!-- Generated from docs/CONV-RESULTS.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/CONV-RESULTS.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/CONV-RESULTS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/CONV-RESULTS.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/CONV-RESULTS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/CONV-RESULTS.md). Edit the repository, not this page.
 
 # Convolution backward, col2im and pooling on VC4 (2026-11-19)
 

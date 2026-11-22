@@ -1,6 +1,6 @@
-<!-- Generated from docs/SOURCES-VERIFICATION.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/SOURCES-VERIFICATION.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/SOURCES-VERIFICATION.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/SOURCES-VERIFICATION.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/SOURCES-VERIFICATION.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/SOURCES-VERIFICATION.md). Edit the repository, not this page.
 
 # Source verification matrix
 

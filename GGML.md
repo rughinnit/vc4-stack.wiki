@@ -1,6 +1,6 @@
-<!-- Generated from docs/GGML.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/GGML.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/GGML.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/GGML.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/GGML.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/GGML.md). Edit the repository, not this page.
 
 # ggml on the VC4 QPUs
 

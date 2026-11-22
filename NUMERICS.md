@@ -1,6 +1,6 @@
-<!-- Generated from docs/NUMERICS.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/NUMERICS.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/NUMERICS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/NUMERICS.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/NUMERICS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/NUMERICS.md). Edit the repository, not this page.
 
 # VC4 QPU numerics — measured facts
 

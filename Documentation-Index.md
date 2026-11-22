@@ -1,6 +1,6 @@
-<!-- Generated from docs/README.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/README.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/README.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/README.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/README.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/README.md). Edit the repository, not this page.
 
 # vc4-stack documentation index
 

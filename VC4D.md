@@ -1,6 +1,6 @@
-<!-- Generated from docs/VC4D.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/VC4D.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/VC4D.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/VC4D.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/VC4D.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/VC4D.md). Edit the repository, not this page.
 
 # vc4d — privileged helper for unprivileged VC4 compute
 

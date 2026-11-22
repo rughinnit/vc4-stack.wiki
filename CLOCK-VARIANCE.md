@@ -1,6 +1,6 @@
-<!-- Generated from docs/CLOCK-VARIANCE.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/CLOCK-VARIANCE.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/CLOCK-VARIANCE.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/CLOCK-VARIANCE.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/CLOCK-VARIANCE.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/CLOCK-VARIANCE.md). Edit the repository, not this page.
 
 # Board performance variance: check the core clock before comparing runs
 

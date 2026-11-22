@@ -1,6 +1,6 @@
-<!-- Generated from README.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from README.md. Edit the repository, not this page. -->
 
-> Generated from [`README.md`](https://github.com/rughinnit/vc4-stack/blob/main/README.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`README.md`](https://github.com/rughinnit/vc4-stack/blob/main/README.md). Edit the repository, not this page.
 
 # vc4-stack — VideoCore IV compute stack
 

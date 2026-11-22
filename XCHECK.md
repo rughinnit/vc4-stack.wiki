@@ -1,6 +1,6 @@
-<!-- Generated from docs/XCHECK.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/XCHECK.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/XCHECK.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/XCHECK.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/XCHECK.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/XCHECK.md). Edit the repository, not this page.
 
 # XCHECK — independent cross-validation of the hand-written QPU encoder
 

@@ -1,6 +1,6 @@
-<!-- Generated from docs/API.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/API.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/API.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/API.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/API.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/API.md). Edit the repository, not this page.
 
 # API reference: `vc4infer` and `torch_vc4`
 

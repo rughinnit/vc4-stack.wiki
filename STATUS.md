@@ -1,6 +1,6 @@
-<!-- Generated from docs/STATUS.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/STATUS.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/STATUS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/STATUS.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/STATUS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/STATUS.md). Edit the repository, not this page.
 
 # Status — is the VC4 stack done?
 

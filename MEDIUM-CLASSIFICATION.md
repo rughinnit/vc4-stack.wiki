@@ -1,6 +1,6 @@
-<!-- Generated from docs/MEDIUM-CLASSIFICATION.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/MEDIUM-CLASSIFICATION.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/MEDIUM-CLASSIFICATION.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/MEDIUM-CLASSIFICATION.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/MEDIUM-CLASSIFICATION.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/MEDIUM-CLASSIFICATION.md). Edit the repository, not this page.
 
 # GPU-accelerated image classification on low-end hardware (lnstadrum, 2021)
 

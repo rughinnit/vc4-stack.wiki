@@ -1,6 +1,6 @@
-<!-- Generated from docs/BUGS.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/BUGS.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/BUGS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/BUGS.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/BUGS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/BUGS.md). Edit the repository, not this page.
 
 # Bugs and fixes — the register
 

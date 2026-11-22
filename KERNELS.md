@@ -1,6 +1,6 @@
-<!-- Generated from docs/KERNELS.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/KERNELS.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/KERNELS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/KERNELS.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/KERNELS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/KERNELS.md). Edit the repository, not this page.
 
 # The five kernels that were gated, and the exact erf-form GELU derivative
 

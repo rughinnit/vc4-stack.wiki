@@ -1,6 +1,6 @@
-<!-- Generated from docs/NCNN.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/NCNN.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/NCNN.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/NCNN.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/NCNN.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/NCNN.md). Edit the repository, not this page.
 
 # ncnn vs the VC4 engine — speed and accuracy, same model
 

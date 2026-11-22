@@ -1,6 +1,6 @@
-<!-- Generated from docs/VC4MON.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/VC4MON.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/VC4MON.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/VC4MON.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/VC4MON.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/VC4MON.md). Edit the repository, not this page.
 
 # vc4mon — read-only V3D register view (vc4top without root)
 

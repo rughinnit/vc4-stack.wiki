@@ -1,6 +1,6 @@
-<!-- Generated from docs/TRAINING.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/TRAINING.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/TRAINING.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/TRAINING.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/TRAINING.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/TRAINING.md). Edit the repository, not this page.
 
 # Training on VC4 — the backward op set, measured
 

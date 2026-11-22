@@ -1,6 +1,6 @@
-<!-- Generated from docs/ECOSYSTEM.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/ECOSYSTEM.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/ECOSYSTEM.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/ECOSYSTEM.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/ECOSYSTEM.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/ECOSYSTEM.md). Edit the repository, not this page.
 
 # The VC4 project family — what lives where
 

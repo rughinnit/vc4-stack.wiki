@@ -1,6 +1,6 @@
-<!-- Generated from docs/INSTALL.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/INSTALL.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/INSTALL.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/INSTALL.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/INSTALL.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/INSTALL.md). Edit the repository, not this page.
 
 # Installing the VideoCore IV stack
 

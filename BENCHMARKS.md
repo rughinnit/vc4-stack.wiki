@@ -1,6 +1,6 @@
-<!-- Generated from docs/BENCHMARKS.md at dd50da4. Edit the repository, not this page. -->
+<!-- Generated from docs/BENCHMARKS.md. Edit the repository, not this page. -->
 
-> Generated from [`docs/BENCHMARKS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/BENCHMARKS.md) at `dd50da4`. Edit the repository, not this page.
+> Generated from [`docs/BENCHMARKS.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/BENCHMARKS.md). Edit the repository, not this page.
 
 # Benchmarks and comparisons — the registry
 
