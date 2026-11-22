@@ -2,11 +2,12 @@
 
 # VC4 stack wiki
 
-Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `1017ea0`.
+Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `38460bc`.
 
 | page | source |
 |---|---|
 | [ACCURACY](ACCURACY) | `docs/ACCURACY.md` |
+| [ACCURACY-FPS](ACCURACY-FPS) | `docs/ACCURACY-FPS.md` |
 | [API](API) | `docs/API.md` |
 | [BACKENDS](BACKENDS) | `docs/BACKENDS.md` |
 | [BENCHMARKS](BENCHMARKS) | `docs/BENCHMARKS.md` |
