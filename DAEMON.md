@@ -1,0 +1,225 @@
+<!-- Generated from docs/DAEMON.md at cbf9276. Edit the repository, not this page. -->
+
+> Generated from [`docs/DAEMON.md`](https://github.com/rughinnit/vc4-stack/blob/main/docs/DAEMON.md) at `cbf9276`. Edit the repository, not this page.
+
+# Running the inference engine unprivileged through vc4d
+
+Status: **done**.  `VC4INFER_DAEMON=1` in `libvc4infer` selects a backend that
+talks to `vc4d`; the direct `/dev/mem` path is unchanged when the flag is
+unset.  The full suite passes as user `raspi` with every shape and gradient
+check clean.
+
+Environment: Raspberry Pi 3B, Debian 13 arm64, **stock clocks** (core 400 MHz,
+V3D 300 MHz, `throttled=0x0`), one boot for every number below.  The board is
+shared with concurrent work; every GPU run was serialised by
+`/tmp/vc4-gpu.lock` and the runs reported here were taken in a quiet window.
+
+## What changed
+
+- `infer/src/vc4_dev_remote.c` (~480 lines): connect to `/run/vc4d.sock`,
+  `ALLOC` one 64 MiB region and `mmap` the dma-buf fd, upload each kernel blob
+  on first use, launch with `UNI_IN_ARENA | WAIT` in one round trip, and do
+  the client-side cache maintenance.
+- `infer/src/vc4_dev.c`: dispatch at `vc4_init`, `vc4__launch`,
+  `vc4_upload`, `vc4_download`, `vc4__l2_flush`, `vc4__write`,
+  `vc4__kernel_load_file`, `vc4__wait_idle`, `vc4__health`, `vc4_shutdown`.
+- `vc4d` protocol version 2: `ALLOC` replies with the region's GPU bus
+  address; `LAUNCH` gains `UNI_IN_ARENA` (uniform words read from the client's
+  arena) and `WAIT` (kick → idle → counters → L2 write-back in one reply).
+  Since 1.2.7 it also gains `UNI_MASK` (a per-slot mask saying which uniform
+  words are addresses, which is what makes parameters ≤ −2.0 possible), and
+  `UPLOAD` may carry the kernel name that keys the program-slot LRU.  Both are
+  opt-in: a client that sends neither gets the exact 1.2.6 behaviour.  The
+  daemon's program table is 128 slots (127 usable) and **evicts LRU-wise**, so
+  a session is no longer limited to 127 distinct kernels; the unit uses
+  `--arena-mb 72` (CMA is 256 MiB; 72 leaves the engine's full 64 MiB client
+  region).
+- Op code (`vc4_gemm.c`, `vc4_ew.c`, `vc4_conv.c`, `vc4_convbwd.c`,
+  `vc4_train.c`) is unchanged except for dirty-range marks where the CPU
+  writes buffers that the GPU later reads.
+
+## Security model
+
+The client holds only an `AF_UNIX SOCK_SEQPACKET` connection and a dma-buf
+mapping.  `/dev/mem`, the V3D register window, the CMA allocation and the
+physical-base discovery are all in `vc4d`, which closes those descriptors and
+drops to `nobody` with an empty capability set before serving requests.  The
+daemon validates every uniform word as "inside this arena" or "a literal
+outside the GPU bus, V3D MMIO and arena-physical windows", keeps one launch in
+flight, bounds the timeout, and goes permanently dead after a GPU timeout.
+`vc4d --strict` adds a SHA-256 program allowlist and refuses raw SRQ writes for
+appliances.  Honest limits: a QPU program is raw machine code and can DMA
+anywhere; the `vc4` group is a mutual-trust group and all clients share one
+arena.
+
+Client evidence, captured while a suite client (`test_train`) was running:
+
+```
+```
+client pid=1312
+Uid:  1000 1000 1000 1000
+Gid:  1000 1000 1000 1000
+CapEff: 0000000000000000
+NoNewPrivs: 0
+open fds:
+ 0 -> /dev/null
+ 1 -> /tmp/vc4-client-evidence.log
+ 2 -> /tmp/vc4-client-evidence.log
+ 3 -> /dev/null          (the dummy lock fd: the daemon owns the real lock)
+ 4 -> socket:[11314]     (AF_UNIX to vc4d)
+PASS: uid 1000, CapEff=0, no /dev/mem
+```
+
+The daemon's own state (same boot): uid 65534, `CapEff=0000000000000000`,
+`NoNewPrivs=1`, and no `/dev/mem` fd after startup.
+```
+
+## Test results
+
+`REPS=5 VC4INFER_DAEMON=1 ./run_tests.sh` as user `raspi` (no sudo):
+
+```
+`test_ew` 5/5 (add/mul/relu/sigmoid/silu/relu_bwd/rsqrt, 0 mismatches),
+`test_matmul` 6 shapes × 5/5 (128³, 256³, 64×48×32, 20×36×44, 16³,
+512×64×288; 0/16384 etc.), `test_conv` 6 cases × 5/5 (3×3 and 1×1, bias and
+no bias, pad 0/1), `test_train_ops` (transpose, relu_bwd, rsqrt, matmul_bt,
+softmax+CE, 0 mismatches), `test_grad` GRADCHECK PASSED, `test_convgrad`
+CONV GRADCHECK PASSED (dW/dX 6×6 pad 0/1, pool fwd/bwd), `test_train --opt
+sgd|adam` 300 steps TRAIN PASSED, `test_convnet --opt sgd|adam` 150 steps
+CONV TRAIN PASSED, and `ALL TESTS PASSED` at the end.  Best suite numbers:
+256³ 8.44 GFLOP/s, 128³ 5.37 GFLOP/s (daemon, GPU time).
+```
+
+## Measurements
+
+Same binary (`tests/bench_matmul.c`), same boot, 5 reps, best wall.  `gpu` is
+the engine's pack+kernel time; `wall` is what the caller waits for.
+
+| size | path | gpu ms | gpu GFLOP/s | wall ms | wall GFLOP/s | overhead (wall) |
+|---|---|---:|---:|---:|---:|---:|
+| 256³ | direct root | 3.962 | 8.47 | 3.980 | 8.43 | — |
+| 256³ | vc4d | 3.998 | 8.39 | 4.289 | 7.82 | **+0.309 ms, 7.8%** |
+| 128³ | direct root | 0.706 | 5.94 | 0.723 | 5.80 | — |
+| 128³ | vc4d | 0.771 | 5.44 | 0.942 | 4.45 | **+0.219 ms, 30%** |
+
+The GPU work is within 1% (256³) / 9% (128³) of the direct path; the wall
+difference is protocol plus cache maintenance.  Two launches cost two round
+trips at ~50 µs and one dirty-range clean (~1.5 MiB at 256³, ~320 KiB at
+128³).  At 256³ that is 7.8%; at 128³ the fixed cost is 30% of a 0.72 ms call,
+which is launch-bound.  First 128³ run after boot is colder (1.25 ms wall).
+
+## Findings worth keeping
+
+- **The CMA dma-buf mapping is cacheable, not write-combining.**  The first
+  port launched with all-zero uniforms: the daemon's uncached `/dev/mem` read
+  did not see the client's stores even after `dsb`.  `dc civac` on the written
+  range fixed it.  The vc4d demo never noticed because it always called
+  `vc4c_sync()`.  Client-side clean before launch, invalidate before CPU read;
+  every line is cleaned before a launch, so a later CIVAC cannot write a stale
+  line over a GPU result.
+- Cache maintenance must be precise.  A full 62 MiB sweep costs ~7 ms at the
+  measured 8–10 GB/s; the engine's dirty set for a 256³ matmul is ~1.5 MiB.
+  Range tracking covers uploads, uniform blocks, per-op scratch and the four
+  persistent output copies.  Missed ranges showed up as `conv` bias failures
+  (the bias is folded into the packed panel *after* the pack launch) and one
+  odd-shaped matmul (scratch reused between ops without a reset).
+- The daemon's per-client program table must hold a whole process's kernel
+  set: one program per shape.  With 16 slots, later conv-gradient kernels
+  failed to upload and the test reported a misleading "out of arena memory".
+  64 fixed it; the arena's code region only has room for ~67.
+- Arena sizing: a 64 MiB daemon arena leaves a client `64 − 2` MiB, one
+  megabyte less than the direct path, which made `test_convgrad` run out
+  late.  The unit uses 72 MiB, which yields the client's full 64 MiB region
+  and a few MiB spare.  A 128 MiB arena is not reliable at boot: contiguous
+  CMA may have fragmented under the vc4 DRM driver, and the shrink ladder then
+  fell back to 64 MiB and reintroduced the failure.  The final suite ran with the
+  64 MiB client region and the 72 MiB daemon; `test_convgrad` was also verified
+  separately against this exact unit.
+
+## Client arenas and CMA accounting
+
+`vc4d` allocates **one** dma-buf from the 256 MiB CMA pool at startup and
+divides it into per-client regions, so a managed engine does not allocate CMA.
+Closing an engine (`vc4_shutdown` -> `vc4c_close`) sends `CLOSE`, and the
+daemon frees the region before it replies; `arena_used` also returns to 0 B
+when the peer socket outlives the process that allocated (B10).
+
+Measured on this board with the 96 MiB unit: 16 engine open/close cycles in one
+process left `arena_used == 0 B` after every close, and `CmaFree` was flat to
+the kilobyte.  Three engines opened at once with `arena_mb=24` also fit, and
+all three regions were released.
+
+`CmaFree` is nevertheless a poor leak counter, because the pool is declared
+`reusable` and page cache occupies it between CMA allocations.  One short
+Python run moved `CmaFree` from 104300 kB to 62256 kB with no GPU client open;
+`echo 3 > /proc/sys/vm/drop_caches` moved it back to 104296 kB.  A low
+`CmaFree` at idle therefore does not mean an arena leaked.
+
+The kernel lines
+
+    cma: __cma_alloc: alloc failed, req-size: 16384 pages, ret: -16
+    cma: __cma_alloc: alloc failed, req-size: 8192 pages, ret: -16
+
+are the *direct* backend's `gpu_alloc()` ladder (64 MiB, then `want/2`), not
+vc4d: a managed client asks the daemon for a region and never calls
+`DMA_HEAP_IOCTL_ALLOC`.  With two daemons holding 48 + 96 MiB, ~58 MiB of free
+pages split by page cache cannot satisfy a 64 MiB contiguous request, and the
+32 MiB retry can still fail on fragmentation.  `infer/tests/test_hybrid.py`
+refuses to run on the direct backend for this reason.
+
+## G2/G3/G4 (1.2.7): the three that turned a transient condition permanent
+
+Each of these was a case where a moment of bad luck (CMA busy, more shapes
+than slots, one parameter below −2.0) became a state the session could not
+leave.  Measured on this board, stock clocks, fanless:
+
+| # | before | after | test |
+|---|---|---|---|
+| G2 | `--arena-mb 16` under CMA pressure came up at **8 MiB**; 8 s after the pressure was released (31 MiB `CmaFree`) it was still **8 MiB**, i.e. until a reboot | retried 0/200/400 ms, then fell back **loudly**; on an idle arena with CMA recovered it exits 75 and the replacement daemon is at the full **16 MiB** | `infer/tests/test_daemon_g2.sh` |
+| G3 | 127/250 uploads; `upload #127 failed: out of arena/slots`, every later kernel unavailable | **250/250 uploaded, 250/250 launched**, 374 LRU evictions, 127 resident; the first kernel runs again after a re-upload. Engine side: 124/200 → **200/200** | `vc4d/test/test_prog_lru`, `infer/tests/test_daemon_kernels` |
+| G4 | `LeakyRelu(-2)` and `Clip(-3,3)` refused with `parameter -2 has bit pattern 0xc0000000`; `Pow(x,-2)` ran (it lowers to `reciprocal(x*x)` and never carried −2 as a uniform) | all three run through the daemon: `max|err|` 0, 0, 9.5e-07 | `vc4d/test/test_uni_mask`, `infer/tests/test_daemon_uni`, `infer/tests/test_daemon_values.py` |
+
+Why the G2 restore is a restart and not a re-allocation in place: by the time
+`vc4d` serves clients it has dropped to `nobody` with an empty capability set
+and closed `/dev/mem`, so it cannot open a larger dma-buf or map a new
+physical base.  Keeping `/dev/mem` open in the unprivileged process would give
+up the property the daemon exists for.  The exit is gated on an idle arena
+(`arena_used == 0`, no clients, no launch in flight) **and** on
+`CmaFree + arena_bytes >= requested + 8 MiB` — the daemon's own block counts,
+because exiting releases it.  Deliberate restarts are spaced by a stamp in
+`/run/vc4d/arena-restore-<MiB>.state` (1 min doubling to 6 h, cleared by a
+start that gets the full size), so a genuinely fragmented board cannot turn
+the restore into a restart loop.  Measured on this board after the upgrade:
+48 MiB of 96 → the gate fired, the daemon exited 75, and the replacement got
+96 MiB; and in a deliberately fragmented state (107 MiB of `CmaFree`, no
+96 MiB block) it stayed at 48 MiB and logged `arena restore: 1 attempt(s)
+already failed; next try in 55 s`.
+
+The G4 wire change adds no bytes: `vc4d_launch_req.pad` became `uni_addr`, and
+the flag is `VC4D_LAUNCH_UNI_MASK` (bit 2).  Program names ride after the code
+in `UPLOAD` (`VC4D_UPLOAD_NAMED`, bit 0) so the request struct is unchanged.
+`HELLO.flags` advertises `VC4D_F_NAMED_PROGS`, `VC4D_F_UNI_MASK` and
+`VC4D_F_ARENA_RESTORE`; the engine checks them and falls back to the 1.2.6
+calls, which is why a new engine works against an old daemon and vice versa.
+- Lock topology: the daemon takes `/tmp/vc4-gpu.lock` per launch, so the
+  tests must not hold it (otherwise both wait and the launch fails as busy).
+  The engine retries `E_BUSY` for a minute, which is what let it coexist with
+  long `qrun_gemm` runs from a concurrent session.  Since the G11 fix the direct path
+  takes the same lock for the same window, so a direct-mode run next to a live
+  daemon takes turns instead of timing out (`conv_nhwc_dil: GPU timeout`);
+  `tests/util.h` therefore never takes it in either mode.  The unit needs
+  `ReadWritePaths=/tmp` to create the lock at boot.
+- No kernel needed a fallback to root.  `vc4_gemm`, `vc4_ew`, `vc4_conv`,
+  `vc4_convbwd`, `vc4_train` and the softmax/pool paths all run through
+  `LAUNCH_WAIT`.
+
+## Reproduce
+
+```sh
+cd /home/raspi/work/vc4d && make && sudo ./tools/install.sh   # protocol v2
+cd /home/raspi/work/engine-daemon
+make
+REPS=5 VC4INFER_DAEMON=1 ./run_tests.sh                       # as raspi
+./build/bench_matmul 256 5                                    # daemon (flag on)
+sudo -n ./build/bench_matmul 256 5                            # direct (flag off)
+```
