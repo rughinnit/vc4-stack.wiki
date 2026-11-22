@@ -2,7 +2,7 @@
 
 # VC4 stack wiki
 
-Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `bdf3f4d`.
+Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `699e9a5`.
 
 | page | source |
 |---|---|
