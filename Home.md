@@ -2,7 +2,7 @@
 
 # VC4 stack wiki
 
-Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `3417149`.
+Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `56c0b00`.
 
 | page | source |
 |---|---|
@@ -17,6 +17,7 @@ Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) a
 | [COMPLETENESS](COMPLETENESS) | `docs/COMPLETENESS.md` |
 | [CONV-RESULTS](CONV-RESULTS) | `docs/CONV-RESULTS.md` |
 | [COST-COMPARISON](COST-COMPARISON) | `docs/COST-COMPARISON.md` |
+| [CPU-BREAKDOWN](CPU-BREAKDOWN) | `docs/CPU-BREAKDOWN.md` |
 | [DAEMON](DAEMON) | `docs/DAEMON.md` |
 | [Documentation-Index](Documentation-Index) | `docs/README.md` |
 | [ECOSYSTEM](ECOSYSTEM) | `docs/ECOSYSTEM.md` |
@@ -47,6 +48,7 @@ Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) a
 | [REFERENCES](REFERENCES) | `docs/REFERENCES.md` |
 | [SOURCES-VERIFICATION](SOURCES-VERIFICATION) | `docs/SOURCES-VERIFICATION.md` |
 | [STATUS](STATUS) | `docs/STATUS.md` |
+| [TINY-LLM](TINY-LLM) | `docs/TINY-LLM.md` |
 | [TRAINING](TRAINING) | `docs/TRAINING.md` |
 | [TRAINING-MEMORY](TRAINING-MEMORY) | `docs/TRAINING-MEMORY.md` |
 | [TRAINING-RESULTS](TRAINING-RESULTS) | `docs/TRAINING-RESULTS.md` |
