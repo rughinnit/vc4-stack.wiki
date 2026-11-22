@@ -2,7 +2,7 @@
 
 # VC4 stack wiki
 
-Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `d75cb40`.
+Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `1017ea0`.
 
 | page | source |
 |---|---|
@@ -18,6 +18,7 @@ Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) a
 | [DAEMON](DAEMON) | `docs/DAEMON.md` |
 | [Documentation-Index](Documentation-Index) | `docs/README.md` |
 | [ECOSYSTEM](ECOSYSTEM) | `docs/ECOSYSTEM.md` |
+| [ENGINE-ARTIFACT](ENGINE-ARTIFACT) | `docs/ENGINE-ARTIFACT.md` |
 | [ENGINE-RESULTS](ENGINE-RESULTS) | `docs/ENGINE-RESULTS.md` |
 | [FINDINGS](FINDINGS) | `docs/FINDINGS.md` |
 | [FRAMEWORKS](FRAMEWORKS) | `docs/FRAMEWORKS.md` |
