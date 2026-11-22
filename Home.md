@@ -2,7 +2,7 @@
 
 # VC4 stack wiki
 
-Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `86c943b`.
+Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) at `d75cb40`.
 
 | page | source |
 |---|---|
@@ -25,6 +25,7 @@ Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) a
 | [INSTALL](INSTALL) | `docs/INSTALL.md` |
 | [KERNELS](KERNELS) | `docs/KERNELS.md` |
 | [MEDIUM-CLASSIFICATION](MEDIUM-CLASSIFICATION) | `docs/MEDIUM-CLASSIFICATION.md` |
+| [MODELS](MODELS) | `docs/MODELS.md` |
 | [NCNN](NCNN) | `docs/NCNN.md` |
 | [NUMERICS](NUMERICS) | `docs/NUMERICS.md` |
 | [ONNX](ONNX) | `docs/ONNX.md` |
@@ -38,6 +39,7 @@ Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) a
 | [OPTIMIZER](OPTIMIZER) | `docs/OPTIMIZER.md` |
 | [Overview](Overview) | `README.md` |
 | [PJRT](PJRT) | `docs/PJRT.md` |
+| [POSITIONING](POSITIONING) | `docs/POSITIONING.md` |
 | [PYTHON-API](PYTHON-API) | `docs/PYTHON-API.md` |
 | [REFERENCES](REFERENCES) | `docs/REFERENCES.md` |
 | [SOURCES-VERIFICATION](SOURCES-VERIFICATION) | `docs/SOURCES-VERIFICATION.md` |
@@ -48,6 +50,7 @@ Generated from [`rughinnit/vc4-stack`](https://github.com/rughinnit/vc4-stack) a
 | [TROUBLESHOOTING](TROUBLESHOOTING) | `docs/TROUBLESHOOTING.md` |
 | [TUTORIAL](TUTORIAL) | `docs/TUTORIAL.md` |
 | [V3DLIB](V3DLIB) | `docs/V3DLIB.md` |
+| [VC4-MODEL](VC4-MODEL) | `docs/VC4-MODEL.md` |
 | [VC4CV](VC4CV) | `docs/VC4CV.md` |
 | [VC4D](VC4D) | `docs/VC4D.md` |
 | [VC4INFER](VC4INFER) | `docs/VC4INFER.md` |
